@@ -1,0 +1,32 @@
+@import './styles/design-tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font: inherit;
+}
+
+input,
+textarea {
+  font: inherit;
+  border: none;
+  background: none;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+}

@@ -1,0 +1,101 @@
+.container {
+    display: flex;
+    width: 100%;
+    padding: var(--space-2) 0;
+}
+
+.userContainer {
+    justify-content: flex-end;
+}
+
+.aiContainer {
+    justify-content: flex-start;
+}
+
+.bubble {
+    max-width: 85%;
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-lg);
+    position: relative;
+    display: flex;
+    gap: var(--space-3);
+    align-items: flex-start;
+    line-height: 1.6;
+    font-size: var(--font-size-base);
+}
+
+.userBubble {
+    background-color: var(--color-primary);
+    color: white;
+    border-bottom-right-radius: var(--space-1);
+}
+
+.aiBubble {
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    border-bottom-left-radius: var(--space-1);
+    width: 100%;
+}
+
+.avatar {
+    background-color: var(--color-primary-hover);
+    color: white;
+    font-size: var(--font-size-sm);
+    font-weight: bold;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 4px;
+}
+
+.content {
+    overflow-x: auto;
+    width: 100%;
+}
+
+.content :global(p) {
+    margin: 0 0 0.5em 0;
+}
+
+.content :global(p):last-child {
+    margin-bottom: 0;
+}
+
+.content :global(pre) {
+    margin: 0.5em 0;
+    border-radius: var(--radius-md) !important;
+    overflow: hidden;
+}
+
+.content :global(code) {
+    font-family: 'Fira Code', monospace;
+    font-size: 0.9em;
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 2px 4px;
+    border-radius: 4px;
+}
+
+.content :global(pre) :global(code) {
+    background-color: transparent;
+    padding: 0;
+}
+
+.content :global(ul),
+.content :global(ol) {
+    margin: 0.5em 0;
+    padding-left: 1.5em;
+}
+
+.content :global(li) {
+    margin-bottom: 0.25em;
+}
+
+.paramText {
+    margin: 0;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
